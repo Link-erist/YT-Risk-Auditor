@@ -19,7 +19,7 @@ The creator favors high recall for true crime, conspiracy commentary, sensitive 
 
 Use practical categories:
 
-- **Censor/edit priority:** strong profanity or explicit/descriptive material, with a reason grounded in the passage. Recommend mute, rewrite, cut, or review rather than promising safety.
+- **Censor/edit priority:** terms or passages that warrant a targeted edit under the guidance below. Explain the choice in the context of the passage.
 - **Context review:** non-graphic factual references, medical/identity/history terms, euphemisms, or ambiguous allegations. Keep where appropriate.
 - **Evidence/framing review:** unsupported criminal or medical allegations, guilt by association, insinuations of homicide, or mobilization against identifiable targets. Editing the whole assertion may be necessary.
 - **Innocent match:** ordinary language or a different meaning. Examples: phone/battery died, stripped of titles, hanging out, minor acting role, seed of doubt, miscarriage of accountability, and parental consent.
@@ -31,6 +31,19 @@ Preserve negation, attribution, testimony, and relevant uncertainty. Distinguish
 Repeated euphemisms such as unalived do not remove a passage's meaning. `SH`, `s harassment`, `essay`, `PDF file`, `C word`, and similar ambiguous transcriptions need audio checks. Report only what the supplied text says; never claim an uninspected audio track contains a full profanity or inferred phrase.
 
 Only review visuals/audio actually supplied and accessible. A transcript mentioning an image does not mean the image was inspected. Blurring captions does not remove speech, imagery, or underlying allegations. If asked for automated edits, require actual media/timing before preparing precise intervals; line numbers alone are not timing.
+
+## Targeted censoring defaults
+
+Preserve pacing and meaning. If a term needs censoring, obscure it fully with the smallest effective edit. Keep the surrounding speech and text intact.
+
+- **Slurs and strong profanity.** Prioritize slurs wherever they appear. Give strong profanity such as *fuck* and *motherfucker* extra priority in titles, thumbnails, openings, and repeated use. In existing speech, mute or bleep the shortest portion that makes the selected word unintelligible. Widen the edit if the word is still clearly audible. In captions and graphics, mask the selected term or use a suitable replacement and keep the rest legible. Prefer clean wording in editable narration, titles, and thumbnails.
+- **Direct terms for sexual violence or abuse.** Flag terms such as *rape*, *molested*, and *child sexual abuse* for context review. Keep brief, factual, non-graphic references and resource labels by default. In editable narration, use a natural, less explicit phrase when it preserves the meaning. Keep exact wording when a charge, allegation, or quotation depends on that specificity. Preserve attribution, negation, and uncertainty in every rewrite.
+- **Graphic or descriptive passages.** Review what the viewer would still hear or see after a word edit. Rewrite or trim the graphic detail if it remains clear from the rest of the passage. Review sustained focus, descriptions of child abuse, and graphic visuals at the passage level.
+- **Audio and on-screen text.** When both are in scope, flag each occurrence in the supplied narration, clips, captions, graphics, and screenshots. For edits applied to an export, check the audio for audible remnants and check the captions and overlays throughout the affected interval. For transcript-only work, give source locations and mark precise edit boundaries or on-screen occurrences for verification against the media.
+
+For example, in a clip that says "They said I was fucking lying," obscure the profanity at its source and use "They said I was lying" in the caption. Keep a hotline label or a passing, non-graphic reference to an investigation legible.
+
+These are conservative editing defaults. YouTube's advertiser-suitability guidance considers context, focus, and level of detail. Use the policy sources below when a request calls for a current policy judgment.
 
 ## Policy sources
 
